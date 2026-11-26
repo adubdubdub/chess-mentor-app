@@ -370,7 +370,7 @@ Brain-Notiz „Schach-Mentor – Bot und App abgleichen“.
 flutter pub get
 flutter analyze
 flutter test --exclude-tags engine   # schnelle Tests, laufen auch in der CI
-STOCKFISH_BIN=/pfad/zu/stockfish flutter test --tags engine   # Vergleich mit dem Bot, braucht Stockfish 17.1
+STOCKFISH_BIN=/root/dev/stockfish/stockfish flutter test --tags engine   # Vergleich mit dem Bot, braucht Stockfish 17.1 (auf dem Heimserver unter diesem Pfad)
 tools/build-apk.sh       # Release-APK: build/app/outputs/flutter-apk/app-release.apk
 adb install -r build/app/outputs/flutter-apk/app-release.apk
 ```
@@ -429,6 +429,12 @@ adb install -r build/app/outputs/flutter-apk/app-release.apk
 - [ ] **Schritt 8:** F-Droid: Übersetzungsdateien, Barrierefreiheit, Datenschutzhinweis (mit Angabe zur KI-Nutzung und den gesendeten Daten)
 
 iOS ist zurückgestellt.
+
+## 🕰️ Vorgänger: Telegram-Bot
+
+Der Telegram-Bot `chess-mentor` (früher `/opt/chess-mentor`) ist seit 15.11.2026 eingestellt und abgebaut: Daten in die App
+übernommen, Repo archiviert, Endpunkt `/chess/explain` aus dem lxc-agent entfernt, Container und Ordner gelöscht. Nicht neu
+aufsetzen. Abbauplan und Historie: Brain `30_Projekte/Archiv/Schach-Mentor – Lichess-Tutor.md`.
 
 ## 📜 Lizenz
 
